@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.creaitive-english.com" }],
+      "destination": "https://creaitive-english.com/:path*",
+      "permanent": true
+    }
+  ]
+}
